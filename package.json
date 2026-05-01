@@ -1,0 +1,16 @@
+{
+  "name": "abhinav-traders-platform",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace apps/api run dev",
+    "dev:admin": "npm --workspace apps/admin-web run dev",
+    "dev:store": "npm --workspace apps/store-web run dev",
+    "dev:mobile": "npm --workspace apps/mobile run dev",
+    "test": "npm --workspace apps/api run test"
+  }
+}
